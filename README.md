@@ -1,6 +1,6 @@
 # LeetCode walkthroughs
 
-Java and Python solutions that go with the YouTube series by Rajatendu Dey (https://www.youtube.com/@rajatendudey). Each folder has the problem link, the idea in a few lines, and both solutions with the reasoning in comments.
+Java and Python solutions that go with the YouTube series by Rajatendu Dey (https://www.youtube.com/@rajatendudey). Each folder has the problem link, the idea in a few lines, and both solutions.
 
 Problem statements belong to LeetCode and are not copied here; follow the link in each folder.
 
