@@ -10,13 +10,18 @@ Problem statements belong to LeetCode and are not copied here; follow the link i
 | 3 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) | Medium |
 | 4 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays) | Hard |
 | 11 | [Container With Most Water](0011-container-with-most-water) | Medium |
+| 15 | [3Sum](0015-3sum) | Medium |
 | 20 | [Valid Parentheses](0020-valid-parentheses) | Easy |
 | 42 | [Trapping Rain Water](0042-trapping-rain-water) | Hard |
 | 49 | [Group Anagrams](0049-group-anagrams) | Medium |
 | 56 | [Merge Intervals](0056-merge-intervals) | Medium |
+| 76 | [Minimum Window Substring](0076-minimum-window-substring) | Hard |
 | 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) | Easy |
+| 128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence) | Medium |
 | 146 | [LRU Cache](0146-lru-cache) | Medium |
 | 200 | [Number of Islands](0200-number-of-islands) | Medium |
 | 238 | [Product of Array Except Self](0238-product-of-array-except-self) | Medium |
+| 347 | [Top K Frequent Elements](0347-top-k-frequent-elements) | Medium |
+| 560 | [Subarray Sum Equals K](0560-subarray-sum-equals-k) | Medium |
 
 License: MIT.
