@@ -1,0 +1,16 @@
+# LeetCode 21 - Merge Two Sorted Lists (Easy)
+# ListNode is provided by LeetCode: val, next
+class Solution:
+    def mergeTwoLists(self, list1, list2):
+        # a dummy knot makes the first stitch as easy as the rest
+        dummy = tail = ListNode()
+        while list1 and list2:
+            # stitch whichever pinned tag is smaller, then slide its pin
+            if list1.val <= list2.val:
+                tail.next, list1 = list1, list1.next
+            else:
+                tail.next, list2 = list2, list2.next
+            tail = tail.next
+        # one ribbon ran out: attach the other's remainder as-is (already sorted)
+        tail.next = list1 if list1 else list2
+        return dummy.next
